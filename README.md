@@ -1,497 +1,443 @@
-CyberTwin 
+# **CyberTwin**
 
-AI-Powered Cybersecurity Digital Twin Platform using Agentic AI and Model Context Protocol (MCP) 
+## **AI-Powered Cybersecurity Digital Twin Platform using Agentic AI and Model Context Protocol (MCP)**
 
- 
+---
 
-Catchy Summary 
+#  Catchy Summary
 
-CyberTwin is an intelligent cybersecurity platform that combines Agentic AI, Model Context Protocol (MCP), Google Gemini, and Digital Twin technology to simulate enterprise cyber environments, analyze security incidents, and recommend mitigation strategies. The platform uses multiple AI agents with memory, reasoning, and orchestration capabilities to provide context-aware cyber threat analysis and autonomous decision support for security operations. 
+CyberTwin is an intelligent cybersecurity platform that combines **Agentic AI**, **Model Context Protocol (MCP)**, **Google Gemini**, and **Digital Twin technology** to simulate enterprise cyber environments, analyze security incidents, and recommend mitigation strategies. The platform uses multiple AI agents with memory, reasoning, and orchestration capabilities to provide context-aware cyber threat analysis and autonomous decision support for security operations.
 
- 
+---
 
-Tech Stack 
+#  Tech Stack
 
-Frontend 
+## Frontend
 
-React.js 
+* React.js
+* Vite
+* HTML5
+* CSS3
+* JavaScript
 
-Vite 
+## Backend
 
-HTML5 
+* Python
+* FastAPI
+* Uvicorn
 
-CSS3 
+## Artificial Intelligence
 
-JavaScript 
+* Google Gemini API
+* Agentic AI
+* Model Context Protocol (MCP)
+* Prompt Engineering
+* Multi-Agent System
 
-Backend 
+## Cybersecurity
 
-Python 
+* Digital Twin
+* Threat Intelligence
+* Incident Simulation
+* AI Reasoning Engine
 
-FastAPI 
+## Development Tools
 
-Uvicorn 
+* Visual Studio Code
+* Git
+* GitHub
+* Postman
 
-Artificial Intelligence 
+---
 
-Google Gemini API 
+#  Prerequisites
 
-Agentic AI 
+Install the following software before running the project.
 
-Model Context Protocol (MCP) 
+| Software              | Version        |
+| --------------------- | -------------- |
+| Python                | 3.11 or Above  |
+| Node.js               | 20 or Above    |
+| npm                   | Latest Version |
+| Git                   | Latest Version |
+| VS Code               | Recommended    |
+| Google Gemini API Key | Required       |
 
-Prompt Engineering 
+---
 
-Multi-Agent System 
+#  Installation Steps
 
-Cybersecurity 
+## Step 1: Clone the Repository
 
-Digital Twin 
+```bash
+git clone https://github.com/YOUR_USERNAME/CyberTwin.git
+```
 
-Threat Intelligence 
+Move into the project folder.
 
-Incident Simulation 
+```bash
+cd CyberTwin
+```
 
-AI Reasoning Engine 
+---
 
-Development Tools 
+## Step 2: Backend Setup
 
-Visual Studio Code 
+Navigate to backend
 
-Git 
+```bash
+cd backend
+```
 
-GitHub 
+Create Virtual Environment
 
-Postman 
+```bash
+python -m venv venv
+```
 
- 
+Activate Virtual Environment
 
-Prerequisites 
+### Windows
 
-Install the following software before running the project. 
+```bash
+venv\Scripts\activate
+```
 
-Software 
+### Linux / macOS
 
-Version 
+```bash
+source venv/bin/activate
+```
 
-Python 
+Install Dependencies
 
-3.11 or Above 
+```bash
+pip install -r requirements.txt
+```
 
-Node.js 
+Create an environment file named
 
-20 or Above 
+```
+.env
+```
 
-npm 
+Example
 
-Latest Version 
+```env
+GEMINI_API_KEY=your_api_key
 
-Git 
+SECRET_KEY=your_secret_key
+```
 
-Latest Version 
+---
 
-VS Code 
+## Step 3: Frontend Setup
 
-Recommended 
+Open another terminal.
 
-Google Gemini API Key 
+```bash
+cd frontend
+```
 
-Required 
+Install Packages
 
- 
+```bash
+npm install
+```
 
-Installation Steps 
+---
 
-Step 1: Clone the Repository 
+# Run Commands
 
-git clone https://github.com/YOUR_USERNAME/CyberTwin.git 
- 
+## Run Backend
 
-Move into the project folder. 
+```bash
+python main.py
+```
 
-cd CyberTwin 
- 
+or
+
+```bash
+uvicorn main:app --reload
+```
+
+---
+
+## Run Frontend
+
+```bash
+npm run dev
+```
+
+---
+
+# Access the Application
+
+Frontend
+
+```
+http://localhost:5173
+```
+
+Backend
+
+```
+http://localhost:8000
+```
+
+Swagger Documentation
+
+```
+http://localhost:8000/docs
+```
+
+---
+
+#  Project Structure
+
+```
+CyberTwin
+│
+├── backend
+│   ├── agents
+│   ├── digital_twin
+│   ├── execution
+│   ├── knowledge
+│   ├── llm
+│   ├── memory
+│   ├── models
+│   ├── orchestrator
+│   ├── reasoning
+│   ├── routes
+│   ├── simulation
+│   ├── app.py
+│   ├── main.py
+│   ├── requirements.txt
+│   └── templates
+│
+├── frontend
+│   ├── public
+│   ├── src
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── vite.config.js
+│   └── index.html
+│
+├── docs
+├── shared
+├── simulation
+├── README.md
+└── .gitignore
+```
+
+---
+
+# System Architecture
+
+```
+                       User
+                        │
+                        ▼
+              React + Vite Frontend
+                        │
+                        ▼
+                 FastAPI Backend
+                        │
+        ┌───────────────┼────────────────┐
+        │               │                │
+        ▼               ▼                ▼
+   Agent Manager    Memory Module   Knowledge Base
+        │               │                │
+        └───────────────┼────────────────┘
+                        ▼
+                Reasoning Engine
+                        │
+                        ▼
+            Model Context Protocol (MCP)
+                        │
+                        ▼
+                Google Gemini LLM
+                        │
+                        ▼
+          Digital Twin Simulation Engine
+                        │
+                        ▼
+            Threat Analysis & Response
+```
+
+---
+
+#  Key Features
+
+* Agentic AI based cyber assistant
+* Multi-Agent collaboration
+* Digital Twin simulation environment
+* Google Gemini integration
+* Model Context Protocol (MCP)
+* Long-term memory management
+* Intelligent reasoning engine
+* Cyber threat intelligence
+* Incident simulation
+* Threat mitigation recommendations
+* Modular architecture
+* REST API support
+* Interactive React dashboard
+* Scalable backend architecture
+
+---
+
+# Environment Variables
+
+Create a file named
+
+```
+backend/.env
+```
+
+Example
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+
+SECRET_KEY=your_secret_key
+
+DATABASE_URL=your_database_url
+```
+
+> **Note:** Never commit the actual `.env` file to GitHub. Instead, include a `.env.example` file with placeholder values.
+
+---
+
+#  API Endpoints
+
+| Method | Endpoint  | Description           |
+| ------ | --------- | --------------------- |
+| GET    | /         | Home API              |
+| POST   | /simulate | Run Cyber Simulation  |
+| POST   | /analyze  | Analyze Threat        |
+| POST   | /chat     | AI Chat               |
+| GET    | /docs     | Swagger Documentation |
 
- 
+---
 
-Step 2: Backend Setup 
+# Workflow
 
-Navigate to backend 
+```
+User Request
+      │
+      ▼
+Frontend Interface
+      │
+      ▼
+FastAPI Backend
+      │
+      ▼
+Orchestrator
+      │
+      ├── Memory
+      ├── Knowledge
+      ├── Reasoning
+      ├── AI Agents
+      │
+      ▼
+Google Gemini
+      │
+      ▼
+Digital Twin
+      │
+      ▼
+Threat Analysis
+      │
+      ▼
+Recommendation
+      │
+      ▼
+User Response
+```
 
-cd backend 
- 
+---
 
-Create Virtual Environment 
+# Future Enhancements
 
-python -m venv venv 
- 
+* Real-time network monitoring
+* SIEM integration
+* Docker deployment
+* Kubernetes deployment
+* Multi-LLM support
+* Retrieval-Augmented Generation (RAG)
+* Voice-enabled AI assistant
+* Autonomous incident response
+* Cloud-native deployment
+* Threat prediction using machine learning
 
-Activate Virtual Environment 
+---
 
-Windows 
+#  Contributing
 
-venv\Scripts\activate 
- 
+Contributions are welcome.
 
-Linux / macOS 
+### Step 1
 
-source venv/bin/activate 
- 
+Fork the repository.
 
-Install Dependencies 
+### Step 2
 
-pip install -r requirements.txt 
- 
+Create a feature branch.
 
-Create an environment file named 
+```bash
+git checkout -b feature-name
+```
 
-.env 
- 
+### Step 3
 
-Example 
+Commit your changes.
 
-GEMINI_API_KEY=your_api_key 
- 
-SECRET_KEY=your_secret_key 
- 
+```bash
+git commit -m "Added new feature"
+```
 
- 
+### Step 4
 
-Step 3: Frontend Setup 
+Push the branch.
 
-Open another terminal. 
+```bash
+git push origin feature-name
+```
 
-cd frontend 
- 
+### Step 5
 
-Install Packages 
+Create a Pull Request.
 
-npm install 
- 
+---
 
-Run Commands 
+# License
 
-Run Backend 
+This project is licensed under the **MIT License**.
 
-python main.py 
- 
+---
 
-or 
+#  Author
 
-uvicorn main:app --reload 
- 
+**Raagavan**
 
- 
+**AI | Agentic AI | MCP | Cybersecurity | Digital Twin | Full Stack Developer**
 
-Run Frontend 
+---
 
-npm run dev 
- 
+#  Support
 
-Access the Application 
+If you found this project useful, please consider giving it a ⭐ on GitHub.
 
-Frontend 
+---
 
-http://localhost:5173 
- 
+## Recommendation
 
-Backend 
+For a repository that will be **public** and viewed by recruiters or judges, add these sections above the summary to make it stand out:
 
-http://localhost:8000 
- 
+* **Project Banner** (an image at the top)
+* **Architecture Diagram**
+* **Screenshots** (Home, Simulation, AI Chat, Threat Analysis)
+* **Demo Video/GIF**
+* **Badges** (Python, FastAPI, React, License, GitHub Stars, Last Commit)
 
-Swagger Documentation 
-
-http://localhost:8000/docs 
- 
-
-Project Structure 
-
-CyberTwin 
-│ 
-├── backend 
-│   ├── agents 
-│   ├── digital_twin 
-│   ├── execution 
-│   ├── knowledge 
-│   ├── llm 
-│   ├── memory 
-│   ├── models 
-│   ├── orchestrator 
-│   ├── reasoning 
-│   ├── routes 
-│   ├── simulation 
-│   ├── app.py 
-│   ├── main.py 
-│   ├── requirements.txt 
-│   └── templates 
-│ 
-├── frontend 
-│   ├── public 
-│   ├── src 
-│   ├── package.json 
-│   ├── package-lock.json 
-│   ├── vite.config.js 
-│   └── index.html 
-│ 
-├── docs 
-├── shared 
-├── simulation 
-├── README.md 
-└── .gitignore 
- 
-
- 
-
-System Architecture 
-
-                     User 
-                       │ 
-                       ▼ 
-             React + Vite Frontend 
-                       │ 
-                       ▼ 
-                FastAPI Backend 
-                       │ 
-       ┌───────────────┼────────────────┐ 
-       │               │                │ 
-       ▼               ▼                ▼ 
-  Agent Manager    Memory Module   Knowledge Base 
-       │               │                │ 
-       └───────────────┼────────────────┘ 
-                       ▼ 
-               Reasoning Engine 
-                       │ 
-                       ▼ 
-           Model Context Protocol (MCP) 
-                       │ 
-                       ▼ 
-               Google Gemini LLM 
-                       │ 
-                       ▼ 
-         Digital Twin Simulation Engine 
-                       │ 
-                       ▼ 
-           Threat Analysis & Response 
- 
-
-Key Features 
-
-Agentic AI based cyber assistant 
-
-Multi-Agent collaboration 
-
-Digital Twin simulation environment 
-
-Google Gemini integration 
-
-Model Context Protocol (MCP) 
-
-Long-term memory management 
-
-Intelligent reasoning engine 
-
-Cyber threat intelligence 
-
-Incident simulation 
-
-Threat mitigation recommendations 
-
-Modular architecture 
-
-REST API support 
-
-Interactive React dashboard 
-
-Scalable backend architecture 
-
-Environment Variables 
-
-Create a file named 
-
-backend/.env 
- 
-
-Example 
-
-GEMINI_API_KEY=your_gemini_api_key 
- 
-SECRET_KEY=your_secret_key 
- 
-DATABASE_URL=your_database_url 
- 
-
-Note: Never commit the actual .env file to GitHub. Instead, include a .env.example file with placeholder values. 
-
- 
-
-API Endpoints 
-
-Method 
-
-Endpoint 
-
-Description 
-
-GET 
-
-/ 
-
-Home API 
-
-POST 
-
-/simulate 
-
-Run Cyber Simulation 
-
-POST 
-
-/analyze 
-
-Analyze Threat 
-
-POST 
-
-/chat 
-
-AI Chat 
-
-GET 
-
-/docs 
-
-Swagger Documentation 
-
- 
-
-Workflow 
-
-User Request 
-     │ 
-     ▼ 
-Frontend Interface 
-     │ 
-     ▼ 
-FastAPI Backend 
-     │ 
-     ▼ 
-Orchestrator 
-     │ 
-     ├── Memory 
-     ├── Knowledge 
-     ├── Reasoning 
-     ├── AI Agents 
-     │ 
-     ▼ 
-Google Gemini 
-     │ 
-     ▼ 
-Digital Twin 
-     │ 
-     ▼ 
-Threat Analysis 
-     │ 
-     ▼ 
-Recommendation 
-     │ 
-     ▼ 
-User Response 
- 
-
- 
-
-Future Enhancements 
-
-Real-time network monitoring 
-
-SIEM integration 
-
-Docker deployment 
-
-Kubernetes deployment 
-
-Multi-LLM support 
-
-Retrieval-Augmented Generation (RAG) 
-
-Voice-enabled AI assistant 
-
-Autonomous incident response 
-
-Cloud-native deployment 
-
-Threat prediction using machine learning 
-
- 
-
-Contributing 
-
-Contributions are welcome. 
-
-Step 1 
-
-Fork the repository. 
-
-Step 2 
-
-Create a feature branch. 
-
-git checkout -b feature-name 
- 
-
-Step 3 
-
-Commit your changes. 
-
-git commit -m "Added new feature" 
- 
-
-Step 4 
-
-Push the branch. 
-
-git push origin feature-name 
- 
-
-Step 5 
-
-Create a Pull Request. 
-
- 
-
-License 
-
-This project is licensed under the MIT License. 
-
-Author 
-
-Raagavan 
-
-AI | Agentic AI | MCP | Cybersecurity | Digital Twin | Full Stack Developer 
-
- 
-
-Support 
-
-If you found this project useful, please consider giving it a ⭐ on GitHub. 
-
- 
-
-Recommendation 
-
-For a repository that will be public and viewed by recruiters or judges, add these sections above the summary to make it stand out: 
-
-Project Banner (an image at the top) 
-
-Architecture Diagram 
-
-Screenshots (Home, Simulation, AI Chat, Threat Analysis) 
-
-Demo Video/GIF 
-
-Badges (Python, FastAPI, React, License, GitHub Stars, Last Commit) 
-
-This structure matches the style commonly seen in high-quality open-source and portfolio repositories. 
-
- 
+This structure matches the style commonly seen in high-quality open-source and portfolio repositories.
